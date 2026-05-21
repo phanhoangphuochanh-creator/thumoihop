@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thư Mời Họp Phụ Huynh Lớp 1/2</title>
-    <!-- Google Fonts: Phông chữ tròn trịa siêu đáng yêu kiểu Chibi Nhật Bản -->
+    <!-- Google Fonts Cute Chibi -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <!-- Tailwind CSS -->
@@ -17,826 +17,172 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        cute: ['Fredoka', 'sans-serif'],
-                        sans: ['Quicksand', 'sans-serif'],
+                        chibi: ['Fredoka', 'sans-serif'],
                     },
                     colors: {
-                        chibi: {
-                            pink: '#FFE4E6',     /* Hồng đào pastel */
-                            sky: '#E0F2FE',      /* Xanh mây trời */
-                            yellow: '#FEF08A',   /* Vàng nắng nhạt */
-                            cream: '#FFFBEB',    /* Kem sữa ấm áp */
-                            mint: '#D1FAE5',     /* Xanh lá bạc hà */
-                            purple: '#F3E8FF',   /* Tím kẹo ngọt */
-                            text: '#475569',     /* Xám ấm áp dịu mắt */
-                            accent: '#FF8A9A'    /* Hồng đậm điểm nhấn */
+                        kinder: {
+                            pink: '#FFEDF2',
+                            hotpink: '#FF6B8B',
+                            yellow: '#FFF9E6',
+                            hotyellow: '#FFC107',
+                            blue: '#E6F4FE',
+                            hotblue: '#4A90E2',
+                            text: '#5C3E35',
                         }
                     }
                 }
             }
         }
     </script>
-    <style>
-        /* Phong cách Chibi bồng bềnh, hoạt hình */
-        body {
-            font-family: 'Quicksand', sans-serif;
-            background-image: radial-gradient(#FEE2E2 1px, transparent 1px), radial-gradient(#E0F2FE 1px, transparent 1px);
-            background-size: 24px 24px;
-            background-position: 0 0, 12px 12px;
-            background-color: #FAFAF9;
-        }
-        
-        .chibi-font {
-            font-family: 'Fredoka', sans-serif;
-        }
-
-        .chibi-border {
-            border: 3px solid #FFCCD5;
-            box-shadow: 0 8px 0px #FFCCD5;
-        }
-
-        .chibi-card-yellow {
-            border: 3px solid #FDE047;
-            box-shadow: 0 6px 0px #FDE047;
-        }
-
-        .chibi-card-sky {
-            border: 3px solid #93C5FD;
-            box-shadow: 0 6px 0px #93C5FD;
-        }
-
-        /* Hiệu ứng nảy bồng bềnh Chibi */
-        @keyframes bounce-slow {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-8px); }
-        }
-        .chibi-bounce {
-            animation: bounce-slow 3s infinite ease-in-out;
-        }
-
-        @media print {
-            body {
-                background: white !important;
-                padding: 0;
-            }
-            .no-print {
-                display: none !important;
-            }
-            .print-shadow-none {
-                box-shadow: none !important;
-                border: 3px solid #cbd5e1 !important;
-            }
-        }
-    </style>
 </head>
-<body class="text-chibi-text min-h-screen flex flex-col pb-12">
+<body class="bg-[#FFF9E6] font-chibi text-kinder-text min-h-screen flex flex-col items-center justify-center p-4">
 
-    <!-- Thanh Navigation Tương Tác Giữa Hai Chế Độ -->
-    <nav class="no-print bg-white/80 backdrop-blur-md border-b-4 border-chibi-pink sticky top-0 z-50 px-4 py-3 mb-8">
-        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-            <div class="flex items-center gap-3">
-                <span class="bg-chibi-pink text-chibi-accent rounded-2xl p-2 w-11 h-11 flex items-center justify-center text-xl chibi-bounce shadow-inner">
-                    <i class="fa-solid fa-face-smile"></i>
-                </span>
+    <!-- THƯ MỜI KHỔ DỌC CUTE CHIBI -->
+    <div class="bg-white w-full max-w-[450px] border-[6px] border-kinder-hotpink rounded-[40px] p-6 md:p-8 shadow-[0_16px_0_#FFD3DC] relative overflow-hidden flex flex-col justify-between my-4">
+        
+        <!-- Sticker trang trí Chibi dễ thương -->
+        <div class="absolute -top-4 -left-4 text-4xl text-yellow-300 animate-bounce"><i class="fa-solid fa-sun"></i></div>
+        <div class="absolute top-10 right-4 text-2xl text-pink-300"><i class="fa-solid fa-heart"></i></div>
+        <div class="absolute bottom-32 -left-2 text-3xl text-sky-300"><i class="fa-solid fa-cloud"></i></div>
+
+        <!-- Tiêu đề trường/lớp -->
+        <div class="text-center">
+            <span class="bg-amber-100 text-amber-700 text-xs font-bold px-4 py-1.5 rounded-full border-2 border-dashed border-amber-300">
+                🏫 TRƯỜNG TIỂU HỌC CHÂU VĂN LIÊM
+            </span>
+            <h1 class="text-3xl font-bold text-kinder-hotblue mt-5 tracking-wide">THƯ MỜI HỌP</h1>
+            <h2 class="text-xl font-bold text-kinder-hotpink bg-pink-50 inline-block px-6 py-1 rounded-full mt-1">LỚP 1/2</h2>
+            <div class="flex justify-center gap-2 mt-3">
+                <span class="text-xs text-yellow-500">⭐</span>
+                <span class="text-xs text-pink-500">⭐</span>
+                <span class="text-xs text-sky-500">⭐</span>
+            </div>
+        </div>
+
+        <!-- Thân thư mời -->
+        <div class="my-6 space-y-5 text-base text-justify leading-relaxed">
+            <p class="font-bold text-lg text-center bg-sky-50 py-2 rounded-2xl text-kinder-hotblue border-2 border-dashed border-sky-200">
+                💌 Kính gửi Quý phụ huynh lớp 1/2
+            </p>
+            
+            <p>
+                Để thông báo tình hình học tập học kỳ II và tổng kết năm học 2025 - 2026 của các con, <span class="font-bold text-kinder-hotpink">GVCN</span> trân trọng kính mời Ba Mẹ đến tham dự buổi họp mặt cuối năm học.
+            </p>
+
+            <!-- Hộp thông tin cuộc họp chi tiết -->
+            <div class="bg-amber-50/80 border-4 border-dashed border-amber-200 rounded-3xl p-4 space-y-3 shadow-inner">
+                <div class="flex items-center gap-3">
+                    <span class="text-2xl">⏰</span>
+                    <div>
+                        <p class="text-xs text-gray-400 font-bold uppercase">Thời gian</p>
+                        <p class="font-bold text-gray-800">08:00 — Thứ Bảy, ngày 23/05</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="text-2xl">📍</span>
+                    <div>
+                        <p class="text-xs text-gray-400 font-bold uppercase">Địa điểm</p>
+                        <p class="font-bold text-gray-800">Phòng số 2 (Phòng học lớp 1/2)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ghi chú lưu ý đặc biệt -->
+            <div class="bg-rose-50 border-2 border-rose-200 rounded-2xl p-3.5 text-sm text-rose-700 shadow-sm">
+                ⚠️ <span class="font-bold">Lưu ý từ GVCN:</span> Nếu PH không tham dự được vui lòng liên hệ GVCN trong ngày thứ Sáu 22/5 để ký một số giấy tờ cần thiết. Trân trọng!
+            </div>
+        </div>
+
+        <!-- PHẦN FORM PHẢN HỒI (Gửi trực tiếp lên Google Drive của giáo viên) -->
+        <div class="border-t-4 border-dashed border-pink-100 pt-5">
+            <h3 class="text-center font-bold text-kinder-hotblue mb-4">✨ PHIẾU PHẢN HỒI ĐIỆN TỬ ✨</h3>
+            
+            <form id="google-feedback-form" class="space-y-4">
+                <!-- Tên học sinh -->
                 <div>
-                    <h4 class="chibi-font font-bold text-base text-chibi-accent">TH Châu Văn Liêm 🌸</h4>
-                    <p class="text-[10px] text-gray-400 font-bold uppercase tracking-wider">Hệ thống Thư mời & Phản hồi Lớp 1/2</p>
-                </div>
-            </div>
-            
-            <div class="flex items-center gap-2 w-full sm:w-auto">
-                <button id="tab-invite-btn" onclick="switchTab('invite')" class="flex-1 sm:flex-initial chibi-font flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl font-bold text-sm transition-all duration-200 bg-chibi-accent text-white shadow-[0_4px_0_#E11D48] hover:translate-y-[2px] hover:shadow-[0_2px_0_#E11D48]">
-                    <i class="fa-solid fa-heart"></i> Thư Mời & Phản Hồi
-                </button>
-                <button id="tab-dashboard-btn" onclick="requestAdminAccess()" class="flex-1 sm:flex-initial chibi-font flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl font-bold text-sm transition-all duration-200 bg-gray-100 text-gray-500 hover:bg-gray-200 border-2 border-gray-200">
-                    <i class="fa-solid fa-key"></i> Góc Giáo Viên
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- THÀNH PHẦN CHÍNH -->
-    <main class="flex-grow max-w-4xl w-full mx-auto px-4 flex flex-col items-center">
-
-        <!-- GIAO DIỆN THƯ MỜI & BIỂU MẪU -->
-        <div id="view-invite" class="w-full flex flex-col items-center gap-10">
-            
-            <!-- Thư mời khổ dọc Chibi (Chuẩn khổ dọc dễ chụp ảnh màn hình / in ấn) -->
-            <div class="card-container bg-[#FFFDF9] w-full max-w-[550px] min-h-[780px] chibi-border rounded-[2.5rem] p-8 md:p-10 relative overflow-hidden flex flex-col justify-between print-shadow-none">
-                
-                <!-- Icon Chibi nổi trang trí -->
-                <div class="absolute top-4 left-4 text-chibi-accent opacity-30 text-3xl chibi-bounce">
-                    <i class="fa-solid fa-paper-plane"></i>
-                </div>
-                <div class="absolute top-6 right-6 text-yellow-400 opacity-40 text-4xl chibi-bounce" style="animation-delay: 1s">
-                    <i class="fa-solid fa-star"></i>
-                </div>
-                <div class="absolute -bottom-6 -left-6 w-24 h-24 bg-chibi-sky/50 rounded-full"></div>
-                <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-chibi-pink/50 rounded-full"></div>
-
-                <!-- Header Chibi -->
-                <div class="text-center relative z-10">
-                    <span class="inline-block bg-chibi-pink/70 text-chibi-accent chibi-font font-bold px-4 py-1.5 rounded-full text-xs uppercase tracking-wider mb-2">
-                        🏫 Trường Tiểu học Châu Văn Liêm
-                    </span>
-                    <h2 class="chibi-font text-chibi-accent text-3xl font-bold mt-2 tracking-tight">Thư Mời Họp Mặt</h2>
-                    <div class="inline-flex items-center gap-2 bg-chibi-yellow px-5 py-1 rounded-full chibi-font font-bold text-sm text-yellow-700 mt-2 border-2 border-yellow-300">
-                        🎈 Lớp học: 1/2 🎈
-                    </div>
+                    <label class="block text-sm font-bold mb-1 ml-1 text-gray-600">Phụ huynh bé:</label>
+                    <input type="text" id="input_student_name" required placeholder="Nhập họ và tên của bé..." 
+                        class="w-full px-4 py-2.5 rounded-2xl border-3 border-gray-200 focus:border-kinder-hotblue focus:ring-0 outline-none transition text-sm font-medium">
                 </div>
 
-                <!-- Thân thư Chibi -->
-                <div class="my-auto relative z-10 space-y-6">
-                    <div class="text-center py-2 bg-rose-50 border-2 border-dashed border-rose-200 rounded-2xl">
-                        <span class="chibi-font font-bold text-lg text-chibi-accent">
-                            🌸 Kính gửi: Quý phụ huynh lớp 1/2 🌸
-                        </span>
-                    </div>
-
-                    <p class="text-justify text-gray-600 leading-relaxed text-sm md:text-base">
-                        Nhằm <strong class="text-chibi-accent">thông báo tình hình học tập Học kỳ II</strong> cũng như cùng nhìn lại hành trình rèn luyện, <strong class="text-blue-500">tổng kết năm học 2025 - 2026</strong> của các con, GVCN lớp 1/2 trân trọng kính mời Quý phụ huynh dành chút thời gian quý báu đến tham dự buổi họp mặt cuối năm học.
-                    </p>
-
-                    <!-- Hộp thông tin Cute Chibi -->
-                    <div class="grid grid-cols-1 gap-3">
-                        <div class="chibi-card-sky bg-sky-50 rounded-2xl p-4 flex items-center gap-4">
-                            <span class="bg-blue-400 text-white rounded-xl w-10 h-10 flex items-center justify-center text-lg shrink-0 shadow-sm">
-                                <i class="fa-regular fa-clock"></i>
-                            </span>
-                            <div>
-                                <h4 class="chibi-font text-xs text-blue-500 uppercase font-semibold">Thời gian</h4>
-                                <p class="text-chibi-text font-bold text-sm md:text-base">08 giờ 00 — Thứ Bảy, ngày 23/05</p>
-                            </div>
-                        </div>
-
-                        <div class="chibi-card-yellow bg-yellow-50 rounded-2xl p-4 flex items-center gap-4">
-                            <span class="bg-yellow-400 text-white rounded-xl w-10 h-10 flex items-center justify-center text-lg shrink-0 shadow-sm">
-                                <i class="fa-solid fa-map-location-dot"></i>
-                            </span>
-                            <div>
-                                <h4 class="chibi-font text-xs text-yellow-600 uppercase font-semibold">Địa điểm</h4>
-                                <p class="text-chibi-text font-bold text-sm md:text-base">Phòng học số 2 (Phòng lớp 1/2)</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Nội dung chính Chibi -->
-                    <div class="bg-indigo-50/50 border-2 border-indigo-100 rounded-2xl p-4 space-y-1.5 text-xs md:text-sm">
-                        <h4 class="chibi-font font-bold text-indigo-500 flex items-center gap-1.5">
-                            <i class="fa-solid fa-clipboard-list"></i> Nội dung cuộc họp:
-                        </h4>
-                        <ul class="list-none pl-4 space-y-1 text-gray-600">
-                            <li class="relative before:content-['⭐'] before:absolute before:-left-4 before:text-[10px]">Thông báo kết quả học tập và rèn luyện HKII.</li>
-                            <li class="relative before:content-['⭐'] before:absolute before:-left-4 before:text-[10px]">Báo cáo tổng kết năm học 2025 - 2026.</li>
-                            <li class="relative before:content-['⭐'] before:absolute before:-left-4 before:text-[10px]">Phối hợp kế hoạch sinh hoạt hè cho các bé.</li>
-                        </ul>
-                    </div>
-
-                    <!-- Hộp Ghi chú bắt buộc nổi bật -->
-                    <div class="bg-rose-50 border-2 border-chibi-accent rounded-2xl p-4 text-center">
-                        <p class="text-xs text-rose-600 font-bold italic leading-relaxed">
-                            ⚠️ "Nếu PH không tham dự được vui lòng liên hệ GVCN trong ngày thứ Sáu 22/5 để ký một số giấy tờ cần thiết. Trân trọng!"
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Chân thư Chibi -->
-                <div class="mt-6 text-center border-t border-gray-100 pt-4 relative z-10">
-                    <p class="text-chibi-accent chibi-font font-bold text-xs italic">
-                        🌻 Sự có mặt đông đủ của Quý phụ huynh là niềm vui của lớp 1/2! 🌻
-                    </p>
-                    <p class="text-[9px] text-gray-400 mt-2 font-bold uppercase tracking-wider">— Giáo viên chủ nhiệm Lớp 1/2 —</p>
-                </div>
-            </div>
-
-            <!-- PHẦN PHẢN HỒI SIÊU TỐI GIẢN (Chỉ có tên Bé & Xác nhận) -->
-            <div class="no-print bg-white w-full max-w-[550px] chibi-border rounded-[2.5rem] p-6 md:p-8">
-                <div class="flex items-center gap-3 mb-6">
-                    <span class="bg-chibi-pink text-chibi-accent rounded-full w-10 h-10 flex items-center justify-center text-lg shadow-inner">
-                        <i class="fa-solid fa-heart-pulse animate-pulse"></i>
-                    </span>
-                    <div>
-                        <h3 class="chibi-font font-bold text-lg text-chibi-accent">Phiếu phản hồi nhanh</h3>
-                        <p class="text-xs text-gray-400">Rất mong nhận được phản hồi sớm từ Ba Mẹ</p>
-                    </div>
-                </div>
-
-                <form id="feedback-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
-                    
-                    <!-- Nhập Phụ huynh bé... -->
-                    <div>
-                        <label class="block text-sm font-bold text-gray-600 mb-1.5 flex items-center gap-1.5 chibi-font">
-                            Phụ huynh bé: <span class="text-red-400">*</span>
-                        </label>
-                        <input type="text" id="student_name" required oninput="updateStudentNameDisplay(this.value)"
-                            placeholder="Nhập họ và tên bé nhà mình..." 
-                            class="w-full px-4 py-3 rounded-2xl border-2 border-chibi-pink focus:border-chibi-accent focus:ring-0 outline-none transition text-base font-medium">
-                    </div>
-
-                    <!-- Xác nhận tham gia -->
-                    <div>
-                        <label class="block text-sm font-bold text-gray-600 mb-2 chibi-font">
-                            Xác nhận tham gia họp: <span class="text-red-400">*</span>
-                        </label>
-                        <div class="grid grid-cols-2 gap-3">
-                            <!-- Sẽ tham gia -->
-                            <label class="relative flex flex-col p-4 bg-white border-2 border-gray-200 rounded-2xl cursor-pointer hover:bg-slate-50 transition" id="label-attendance-yes">
-                                <input type="radio" name="attendance" value="Tham gia" required class="sr-only" onchange="toggleAttendanceCard(true)">
-                                <div class="flex items-center gap-2">
-                                    <span id="icon-attendance-yes" class="w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center text-white shrink-0 text-xs">
-                                        <i class="fa-solid fa-check"></i>
-                                    </span>
-                                    <span class="font-bold text-gray-700 text-sm">Sẽ tham gia họp</span>
-                                </div>
-                            </label>
-
-                            <!-- Không tham gia -->
-                            <label class="relative flex flex-col p-4 bg-white border-2 border-gray-200 rounded-2xl cursor-pointer hover:bg-slate-50 transition" id="label-attendance-no">
-                                <input type="radio" name="attendance" value="Không tham gia" required class="sr-only" onchange="toggleAttendanceCard(false)">
-                                <div class="flex items-center gap-2">
-                                    <span id="icon-attendance-no" class="w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center text-white shrink-0 text-xs">
-                                        <i class="fa-solid fa-check"></i>
-                                    </span>
-                                    <span class="font-bold text-gray-700 text-sm">Không tham gia</span>
-                                </div>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Dòng nhắc nhở kế bên nút gửi -->
-                    <div class="p-3 bg-rose-50 border-l-4 border-chibi-accent rounded-xl text-[11px] text-rose-600 font-medium leading-normal">
-                        * Ghi chú: Nếu PH không tham dự được vui lòng liên hệ GVCN trong ngày thứ Sáu 22/5 để ký một số giấy tờ cần thiết. Trân trọng!
-                    </div>
-
-                    <!-- Nút Gửi Phản Hồi Chibi -->
-                    <button type="submit" id="submit-btn" class="w-full chibi-font bg-chibi-accent hover:bg-rose-500 text-white font-bold py-3.5 px-6 rounded-2xl shadow-[0_5px_0_#E11D48] active:translate-y-[2px] active:shadow-[0_2px_0_#E11D48] transition-all flex items-center justify-center gap-2 text-base">
-                        <i class="fa-solid fa-heart"></i> Gửi Xác Nhận Phản Hồi
-                    </button>
-                </form>
-            </div>
-        </div>
-
-        <!-- GIAO DIỆN BẢNG ĐIỀU KHIỂN (Góc Giáo viên) -->
-        <div id="view-dashboard" class="w-full hidden">
-            <!-- Thẻ thống kê -->
-            <div class="bg-white border-4 border-chibi-pink rounded-[2.5rem] p-6 shadow-md mb-6 relative overflow-hidden">
-                <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
-                    <div>
-                        <span class="bg-chibi-pink text-chibi-accent text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider chibi-font">Dành riêng cho Giáo viên</span>
-                        <h2 class="chibi-font font-bold text-2xl text-chibi-text mt-1">Sổ Phản Hồi Họp Lớp 1/2 📝</h2>
-                        <p class="text-xs text-gray-400">Xem kết quả xác nhận tham dự từ phụ huynh</p>
-                    </div>
-                    
-                    <button onclick="exportToGoogleDriveCSV()" class="chibi-font bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-2.5 px-5 rounded-2xl shadow-[0_4px_0_#059669] hover:translate-y-[2px] hover:shadow-[0_2px_0_#059669] transition-all flex items-center gap-2 text-xs">
-                        <i class="fa-solid fa-file-excel text-base"></i> Xuất File / Đưa lên Google Drive
-                    </button>
-                </div>
-
-                <!-- Widgets Thống Kê nhanh -->
-                <div class="grid grid-cols-3 gap-4">
-                    <div class="bg-sky-50 rounded-2xl p-3 border-2 border-sky-200 text-center">
-                        <p class="text-[10px] text-gray-400 font-bold uppercase">Tổng phản hồi</p>
-                        <h3 id="stat-total" class="chibi-font font-bold text-xl md:text-2xl text-blue-500">0</h3>
-                    </div>
-                    <div class="bg-emerald-50 rounded-2xl p-3 border-2 border-emerald-200 text-center">
-                        <p class="text-[10px] text-gray-400 font-bold uppercase">Đồng Ý Tham Gia</p>
-                        <h3 class="chibi-font font-bold text-xl md:text-2xl text-emerald-600"><span id="stat-yes">0</span> <span id="stat-yes-pct" class="text-xs font-normal"></span></h3>
-                    </div>
-                    <div class="bg-rose-50 rounded-2xl p-3 border-2 border-rose-200 text-center">
-                        <p class="text-[10px] text-gray-400 font-bold uppercase">Bận / Không đi</p>
-                        <h3 class="chibi-font font-bold text-xl md:text-2xl text-rose-500"><span id="stat-no">0</span> <span id="stat-no-pct" class="text-xs font-normal"></span></h3>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Bảng chi tiết kết quả -->
-            <div class="bg-white border-4 border-chibi-pink rounded-[2.5rem] p-6 shadow-md overflow-hidden">
-                <!-- Thanh tìm kiếm lọc -->
-                <div class="flex flex-col sm:flex-row gap-3 justify-between items-center mb-6">
-                    <div class="relative w-full sm:max-w-xs">
-                        <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
-                            <i class="fa-solid fa-magnifying-glass"></i>
-                        </span>
-                        <input type="text" id="search-input" oninput="filterResponses()" placeholder="Tìm tên bé..." class="w-full pl-9 pr-4 py-2 border-2 border-gray-200 rounded-xl outline-none focus:border-chibi-pink text-sm">
-                    </div>
-                    
-                    <div class="flex gap-2 w-full sm:w-auto shrink-0 pb-1 sm:pb-0 overflow-x-auto">
-                        <button onclick="filterStatus('All')" id="filter-all-btn" class="chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-chibi-accent text-white">Tất cả</button>
-                        <button onclick="filterStatus('Tham gia')" id="filter-yes-btn" class="chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-gray-100 text-gray-600 hover:bg-gray-200">Sẽ tham gia</button>
-                        <button onclick="filterStatus('Không tham gia')" id="filter-no-btn" class="chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-gray-100 text-gray-600 hover:bg-gray-200">Không tham gia</button>
-                    </div>
-                </div>
-
-                <!-- Bảng cuộn di động -->
-                <div class="overflow-x-auto">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-slate-50 border-b-2 border-gray-100 text-gray-400 font-bold">
-                                <th class="p-4 rounded-l-xl">Phụ huynh bé</th>
-                                <th class="p-4">Ý kiến họp</th>
-                                <th class="p-4">Ngày giờ đăng ký</th>
-                                <th class="p-4 rounded-r-xl text-center">Hành động</th>
-                            </tr>
-                        </thead>
-                        <tbody id="responses-table-body" class="divide-y divide-gray-100">
-                            <tr>
-                                <td colspan="4" class="p-8 text-center text-gray-400">Đang đồng bộ dữ liệu...</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </div>
-
-    </main>
-
-    <!-- THÔNG BÁO MODAL TỰ DỰNG (Thế chỗ alert()) -->
-    <div id="custom-modal" class="fixed inset-0 bg-black/50 z-[100] hidden items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl text-center border-4 border-chibi-pink transform scale-90 transition-transform duration-200" id="modal-container">
-            <span id="modal-icon" class="inline-flex items-center justify-center w-16 h-16 rounded-full mb-4 text-3xl"></span>
-            <h3 id="modal-title" class="chibi-font font-bold text-xl text-chibi-accent mb-2">Tiêu đề</h3>
-            <p id="modal-desc" class="text-gray-500 text-sm leading-relaxed mb-6">Mô tả thông báo</p>
-            <div class="flex gap-2 justify-center">
-                <button id="modal-close-btn" onclick="closeModal()" class="w-full chibi-font bg-chibi-accent hover:bg-rose-500 text-white font-bold py-2.5 px-6 rounded-xl text-sm transition">Đóng lại</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL MẬT KHẨU CHO GVCN -->
-    <div id="password-modal" class="fixed inset-0 bg-black/50 z-[100] hidden items-center justify-center p-4">
-        <div class="bg-white border-4 border-chibi-pink rounded-3xl max-w-sm w-full p-6 shadow-2xl transform scale-90 transition-transform duration-200">
-            <div class="text-center mb-4">
-                <span class="inline-flex items-center justify-center w-12 h-12 bg-amber-50 text-amber-500 rounded-full text-2xl">
-                    <i class="fa-solid fa-lock"></i>
-                </span>
-                <h3 class="chibi-font font-bold text-lg text-chibi-text mt-2">Xác Thực Giáo Viên 🌸</h3>
-                <p class="text-xs text-gray-400">Vui lòng nhập mã PIN bảo mật</p>
-                <p class="text-xs text-rose-500 font-semibold mt-1">(Mã kiểm thử: 1234)</p>
-            </div>
-            
-            <div class="space-y-4">
-                <input type="password" id="admin-pin-input" placeholder="Nhập mã PIN" class="w-full text-center px-4 py-2.5 border-2 border-gray-200 rounded-xl outline-none focus:border-chibi-pink text-lg tracking-widest font-bold">
-                <p id="pin-error-msg" class="text-xs text-red-500 text-center hidden">Mã PIN không chính xác, vui lòng thử lại!</p>
-                
-                <div class="flex gap-2">
-                    <button onclick="closePasswordModal()" class="w-1/2 bg-gray-100 hover:bg-gray-200 text-gray-500 font-bold py-2 px-4 rounded-xl text-sm transition">Hủy</button>
-                    <button onclick="submitAdminPIN()" class="w-1/2 bg-chibi-accent hover:bg-rose-500 text-white font-bold py-2 px-4 rounded-xl text-sm transition shadow-[0_3px_0_#E11D48]">Xác nhận</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- HƯỚNG DẪN XUẤT FILE GOOGLE DRIVE MODAL -->
-    <div id="guide-drive-modal" class="fixed inset-0 bg-black/50 z-[100] hidden items-center justify-center p-4">
-        <div class="bg-white border-4 border-chibi-pink rounded-3xl max-w-md w-full p-6 shadow-2xl">
-            <div class="flex items-center gap-3 mb-4">
-                <span class="bg-emerald-100 text-emerald-600 w-10 h-10 rounded-full flex items-center justify-center text-lg">
-                    <i class="fa-brands fa-google-drive"></i>
-                </span>
+                <!-- Lựa chọn tham gia -->
                 <div>
-                    <h3 class="chibi-font font-bold text-lg text-emerald-600">Đưa kết quả lên Google Drive</h3>
-                    <p class="text-xs text-gray-400">Hướng dẫn đưa danh sách tiếng Việt cực kỳ dễ dàng</p>
+                    <label class="block text-sm font-bold mb-1.5 ml-1 text-gray-600">Xác nhận tham gia:</label>
+                    <div class="grid grid-cols-2 gap-2">
+                        <label class="border-3 border-gray-200 rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer hover:bg-slate-50 transition relative" id="card-yes">
+                            <input type="radio" name="attendance" value="Tham gia" required class="sr-only" onchange="selectOption(true)">
+                            <span class="text-xl mb-1">✅</span>
+                            <span class="text-xs font-bold text-gray-700">Sẽ tham gia</span>
+                        </label>
+                        
+                        <label class="border-3 border-gray-200 rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer hover:bg-slate-50 transition relative" id="card-no">
+                            <input type="radio" name="attendance" value="Không tham gia" required class="sr-only" onchange="selectOption(false)">
+                            <span class="text-xl mb-1">❌</span>
+                            <span class="text-xs font-bold text-gray-700">Không tham gia</span>
+                        </label>
+                    </div>
                 </div>
-            </div>
 
-            <div class="space-y-4 text-xs md:text-sm text-gray-600 leading-relaxed">
-                <div class="flex gap-3">
-                    <span class="bg-slate-100 text-gray-700 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">1</span>
-                    <p>Hệ thống đã tự động tải xuống tệp danh sách dạng **CSV (Phan_Hoi_Hop_Phu_Huynh.csv)** về thiết bị.</p>
-                </div>
-                <div class="flex gap-3">
-                    <span class="bg-slate-100 text-gray-700 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">2</span>
-                    <p>Hãy truy cập vào **Google Drive** cá nhân hoặc của trường của bạn (drive.google.com).</p>
-                </div>
-                <div class="flex gap-3">
-                    <span class="bg-slate-100 text-gray-700 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">3</span>
-                    <p>**Kéo thả tệp CSV** vừa tải trực tiếp lên kho lưu trữ Drive.</p>
-                </div>
-                <div class="flex gap-3">
-                    <span class="bg-slate-100 text-gray-700 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">4</span>
-                    <p>Nhấp đúp chuột vào tệp trên Drive, chọn **"Mở bằng Google Trang tính"** (Open with Google Sheets). Bạn sẽ có ngay một bảng Excel tiếng Việt chuẩn 100%!</p>
-                </div>
-            </div>
-
-            <button onclick="closeGuideModal()" class="w-full mt-6 chibi-font bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-2.5 px-4 rounded-xl text-sm transition shadow-[0_3px_0_#047857]">Tôi đã hiểu, hoàn thành!</button>
+                <!-- Nút gửi nhận phản hồi -->
+                <button type="submit" id="btn-submit" class="w-full bg-kinder-hotpink hover:bg-pink-600 text-white font-bold py-3 px-4 rounded-2xl shadow-md transform hover:scale-[1.02] active:scale-[0.98] transition duration-150 flex items-center justify-center gap-2 mt-2">
+                    <i class="fa-solid fa-heart animate-pulse"></i> Gửi phản hồi cho Cô giáo
+                </button>
+            </form>
         </div>
     </div>
 
-    <!-- LOGIC VÀ KẾT NỐI DỮ LIỆU ĐÁM MÂY -->
-    <script type="module">
-        import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
-        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
-        import { getFirestore, collection, addDoc, onSnapshot, doc, deleteDoc } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
-
-        const appId = typeof __app_id !== 'undefined' ? __app_id : 'chibi-app-id';
-        let firebaseConfig = null;
-        if (typeof __firebase_config !== 'undefined' && __firebase_config) {
-            try {
-                firebaseConfig = JSON.parse(__firebase_config);
-            } catch (e) {
-                console.error("Lỗi cấu hình Firebase:", e);
-            }
-        }
-
-        let db = null;
-        let auth = null;
-        let user = null;
-        let isCloudActive = false;
-
-        let responsesList = [];
-        let activeFilter = 'All';
-        let activeSearchQuery = '';
-
-        function onResponsesUpdated(list) {
-            responsesList = list;
-            renderStats();
-            renderTable();
-        }
-
-        async function init() {
-            if (!firebaseConfig) {
-                loadDemoData();
-                return;
-            }
-
-            try {
-                const app = initializeApp(firebaseConfig);
-                auth = getAuth(app);
-                db = getFirestore(app);
-
-                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-                    await signInWithCustomToken(auth, __initial_auth_token);
-                } else {
-                    await signInAnonymously(auth);
-                }
-
-                onAuthStateChanged(auth, (usr) => {
-                    user = usr;
-                    if (user) {
-                        isCloudActive = true;
-                        startSyncingData();
-                    }
-                });
-            } catch (err) {
-                loadDemoData();
-            }
-        }
-
-        function loadDemoData() {
-            responsesList = [
-                { id: '1', studentName: 'Nguyễn Minh Quân', attendance: 'Tham gia', timestamp: Date.now() - 3600000 },
-                { id: '2', studentName: 'Trần Mỹ Dung', attendance: 'Tham gia', timestamp: Date.now() - 7200000 },
-                { id: '3', studentName: 'Lê Hoàng Phong', attendance: 'Không tham gia', timestamp: Date.now() - 10800000 }
-            ];
-            onResponsesUpdated(responsesList);
-        }
-
-        function startSyncingData() {
-            if (!isCloudActive || !db || !user) return;
-            const collectionRef = collection(db, 'artifacts', appId, 'public', 'data', 'responses');
-            
-            onSnapshot(collectionRef, (snapshot) => {
-                const fetched = [];
-                snapshot.forEach((doc) => {
-                    fetched.push({ id: doc.id, ...doc.data() });
-                });
-                fetched.sort((a, b) => b.timestamp - a.timestamp);
-                onResponsesUpdated(fetched);
-            }, (err) => {
-                console.error("Lỗi đồng bộ: ", err);
-            });
-        }
-
-        async function submitResponse(data) {
-            const payload = {
-                studentName: data.studentName.trim(),
-                attendance: data.attendance,
-                timestamp: Date.now()
-            };
-
-            if (isCloudActive && db && user) {
-                try {
-                    const collectionRef = collection(db, 'artifacts', appId, 'public', 'data', 'responses');
-                    await addDoc(collectionRef, payload);
-                    return true;
-                } catch (e) {
-                    return false;
-                }
-            } else {
-                const mockItem = { id: 'mock_' + Date.now(), ...payload };
-                responsesList.unshift(mockItem);
-                onResponsesUpdated(responsesList);
-                return true;
-            }
-        }
-
-        async function deleteResponse(id) {
-            if (isCloudActive && db && user) {
-                try {
-                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'responses', id);
-                    await deleteDoc(docRef);
-                    return true;
-                } catch (e) {
-                    return false;
-                }
-            } else {
-                responsesList = responsesList.filter(item => item.id !== id);
-                onResponsesUpdated(responsesList);
-                return true;
-            }
-        }
-
-        window.submitResponse = submitResponse;
-        window.deleteResponse = deleteResponse;
-        window.getResponsesList = () => responsesList;
-        window.getActiveFilter = () => activeFilter;
-        window.setActiveFilter = (f) => { activeFilter = f; };
-        window.getActiveSearchQuery = () => activeSearchQuery;
-        window.setActiveSearchQuery = (q) => { activeSearchQuery = q; };
-
-        init();
-    </script>
-
+    <!-- BỘ LOGIC KẾT NỐI KHÔNG DÂY VỚI GOOGLE SHEETS -->
     <script>
-        function updateStudentNameDisplay(value) {
-            // Không còn gán cụ thể cho từng cá nhân, chỉ giữ lại định dạng kính gửi toàn phụ huynh lớp 1/2.
-        }
+        const GOOGLE_FORM_ID = "1FAIpQLScR8JyIZQo3B2ouaREkNnRxiIcPQTx07Um8buoFr9p0lOYrFg"; 
+        const ENTRY_STUDENT_NAME = "entry.633839049";
+        const ENTRY_ATTENDANCE   = "entry.1646815805";
 
-        function toggleAttendanceCard(isAttending) {
-            const labelYes = document.getElementById('label-attendance-yes');
-            const labelNo = document.getElementById('label-attendance-no');
-            const iconYes = document.getElementById('icon-attendance-yes');
-            const iconNo = document.getElementById('icon-attendance-no');
-
-            if (isAttending) {
-                labelYes.className = 'relative flex flex-col p-4 bg-emerald-50 border-2 border-emerald-500 rounded-2xl cursor-pointer transition';
-                iconYes.className = 'w-5 h-5 bg-emerald-500 rounded-full flex items-center justify-center text-white shrink-0 text-xs';
-                
-                labelNo.className = 'relative flex flex-col p-4 bg-white border-2 border-gray-200 rounded-2xl cursor-pointer hover:bg-slate-50 transition';
-                iconNo.className = 'w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center text-white shrink-0 text-xs';
+        function selectOption(isYes) {
+            const cardYes = document.getElementById('card-yes');
+            const cardNo = document.getElementById('card-no');
+            if (isYes) {
+                cardYes.className = "border-3 border-emerald-50 bg-emerald-50 rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer transition";
+                cardNo.className = "border-3 border-gray-200 bg-white rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer transition";
             } else {
-                labelNo.className = 'relative flex flex-col p-4 bg-rose-50 border-2 border-rose-500 rounded-2xl cursor-pointer transition';
-                iconNo.className = 'w-5 h-5 bg-rose-500 rounded-full flex items-center justify-center text-white shrink-0 text-xs';
-                
-                labelYes.className = 'relative flex flex-col p-4 bg-white border-2 border-gray-200 rounded-2xl cursor-pointer hover:bg-slate-50 transition';
-                iconYes.className = 'w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center text-white shrink-0 text-xs';
+                cardNo.className = "border-3 border-rose-50 bg-rose-50 rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer transition";
+                cardYes.className = "border-3 border-gray-200 bg-white rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer transition";
             }
         }
 
-        async function handleFormSubmit(event) {
-            event.preventDefault();
-            const submitBtn = document.getElementById('submit-btn');
-            const studentName = document.getElementById('student_name').value;
+        document.getElementById('google-feedback-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const btn = document.getElementById('btn-submit');
+            const studentName = document.getElementById('input_student_name').value;
             const attendance = document.querySelector('input[name="attendance"]:checked').value;
 
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = `<i class="fa-solid fa-spinner animate-spin"></i> Đang gửi...`;
+            btn.disabled = true;
+            btn.innerHTML = `<i class="fa-solid fa-circle-notch animate-spin"></i> Đang gửi phản hồi...`;
 
-            const success = await window.submitResponse({
-                studentName,
-                attendance
-            });
-
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = `<i class="fa-solid fa-heart"></i> Gửi Xác Nhận Phản Hồi`;
-
-            if (success) {
-                document.getElementById('feedback-form').reset();
-                // Reset card styles
-                document.getElementById('label-attendance-yes').className = 'relative flex flex-col p-4 bg-white border-2 border-gray-200 rounded-2xl cursor-pointer hover:bg-slate-50 transition';
-                document.getElementById('icon-attendance-yes').className = 'w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center text-white shrink-0 text-xs';
-                document.getElementById('label-attendance-no').className = 'relative flex flex-col p-4 bg-white border-2 border-gray-200 rounded-2xl cursor-pointer hover:bg-slate-50 transition';
-                document.getElementById('icon-attendance-no').className = 'w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center text-white shrink-0 text-xs';
-
-                showCustomModal(
-                    "Đã Gửi Phản Hồi! 🌸",
-                    `Hệ thống đã ghi nhận phản hồi của Phụ huynh bé ${studentName}. Xin chân thành cảm ơn quý phụ huynh!`,
-                    "fa-solid fa-circle-check text-emerald-500 bg-emerald-50"
-                );
-            } else {
-                showCustomModal(
-                    "Gửi thất bại",
-                    "Đã có lỗi xảy ra. Vui lòng thử lại sau.",
-                    "fa-solid fa-triangle-exclamation text-rose-500 bg-rose-50"
-                );
-            }
-        }
-
-        function switchTab(tabId) {
-            const viewInvite = document.getElementById('view-invite');
-            const viewDashboard = document.getElementById('view-dashboard');
-            const tabInviteBtn = document.getElementById('tab-invite-btn');
-            const tabDashboardBtn = document.getElementById('tab-dashboard-btn');
-
-            if (tabId === 'invite') {
-                viewInvite.classList.remove('hidden');
-                viewDashboard.classList.add('hidden');
-                tabInviteBtn.className = "flex-1 sm:flex-initial chibi-font flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl font-bold text-sm transition-all duration-200 bg-chibi-accent text-white shadow-[0_4px_0_#E11D48]";
-                tabDashboardBtn.className = "flex-1 sm:flex-initial chibi-font flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl font-bold text-sm transition-all duration-200 bg-gray-100 text-gray-500 hover:bg-gray-200 border-2 border-gray-200";
-            } else {
-                viewInvite.classList.add('hidden');
-                viewDashboard.classList.remove('hidden');
-                tabDashboardBtn.className = "flex-1 sm:flex-initial chibi-font flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl font-bold text-sm transition-all duration-200 bg-emerald-500 text-white shadow-[0_4px_0_#047857]";
-                tabInviteBtn.className = "flex-1 sm:flex-initial chibi-font flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl font-bold text-sm transition-all duration-200 bg-gray-100 text-gray-500 hover:bg-gray-200 border-2 border-gray-200";
-            }
-        }
-
-        function requestAdminAccess() {
-            document.getElementById('password-modal').classList.remove('hidden');
-            document.getElementById('password-modal').classList.add('flex');
-            document.getElementById('admin-pin-input').value = '';
-            document.getElementById('pin-error-msg').classList.add('hidden');
-            document.getElementById('admin-pin-input').focus();
-        }
-
-        function closePasswordModal() {
-            document.getElementById('password-modal').classList.remove('flex');
-            document.getElementById('password-modal').classList.add('hidden');
-        }
-
-        function submitAdminPIN() {
-            const input = document.getElementById('admin-pin-input').value;
-            if (input === '1234') {
-                closePasswordModal();
-                switchTab('dashboard');
-            } else {
-                document.getElementById('pin-error-msg').classList.remove('hidden');
-            }
-        }
-
-        function renderStats() {
-            const list = window.getResponsesList();
-            const total = list.length;
-            const yesCount = list.filter(item => item.attendance === 'Tham gia').length;
-            const noCount = list.filter(item => item.attendance === 'Không tham gia').length;
-
-            document.getElementById('stat-total').innerText = total;
-            document.getElementById('stat-yes').innerText = yesCount;
-            document.getElementById('stat-no').innerText = noCount;
-
-            if (total > 0) {
-                document.getElementById('stat-yes-pct').innerText = `(${Math.round(yesCount/total*100)}%)`;
-                document.getElementById('stat-no-pct').innerText = `(${Math.round(noCount/total*100)}%)`;
-            } else {
-                document.getElementById('stat-yes-pct').innerText = '(0%)';
-                document.getElementById('stat-no-pct').innerText = '(0%)';
-            }
-        }
-
-        function renderTable() {
-            const list = window.getResponsesList();
-            const tableBody = document.getElementById('responses-table-body');
-            const filter = window.getActiveFilter();
-            const search = window.getActiveSearchQuery().toLowerCase().trim();
-
-            tableBody.innerHTML = '';
-
-            const filteredList = list.filter(item => {
-                const matchesFilter = filter === 'All' || item.attendance === filter;
-                const matchesSearch = item.studentName.toLowerCase().includes(search);
-                return matchesFilter && matchesSearch;
-            });
-
-            if (filteredList.length === 0) {
-                tableBody.innerHTML = `
-                    <tr>
-                        <td colspan="4" class="p-8 text-center text-gray-400 font-medium">Chưa có phản hồi nào phù hợp 🌸</td>
-                    </tr>
-                `;
-                return;
-            }
-
-            filteredList.forEach(item => {
-                const tr = document.createElement('tr');
-                tr.className = "hover:bg-slate-50/50 transition";
-
-                const badgeClass = item.attendance === 'Tham gia' 
-                    ? 'bg-emerald-100 text-emerald-800 border-emerald-200' 
-                    : 'bg-rose-100 text-rose-800 border-rose-200';
-
-                tr.innerHTML = `
-                    <td class="p-4 font-bold text-gray-700">Phụ huynh bé: ${escapeHtml(item.studentName)}</td>
-                    <td class="p-4">
-                        <span class="px-3 py-1 rounded-full text-xs font-bold border ${badgeClass}">
-                            ${escapeHtml(item.attendance)}
-                        </span>
-                    </td>
-                    <td class="p-4 text-xs text-gray-500">${new Date(item.timestamp).toLocaleString('vi-VN')}</td>
-                    <td class="p-4 text-center">
-                        <button onclick="handleDelete('${item.id}', '${escapeHtml(item.studentName)}')" class="text-rose-400 hover:text-rose-600 w-8 h-8 rounded-full hover:bg-rose-50 transition flex items-center justify-center mx-auto">
-                            <i class="fa-regular fa-trash-can"></i>
-                        </button>
-                    </td>
-                `;
-                tableBody.appendChild(tr);
-            });
-        }
-
-        function filterResponses() {
-            const value = document.getElementById('search-input').value;
-            window.setActiveSearchQuery(value);
-            renderTable();
-        }
-
-        function filterStatus(status) {
-            window.setActiveFilter(status);
+            const submitUrl = `https://docs.google.com/forms/d/e/${GOOGLE_FORM_ID}/formResponse`;
             
-            const btnAll = document.getElementById('filter-all-btn');
-            const btnYes = document.getElementById('filter-yes-btn');
-            const btnNo = document.getElementById('filter-no-btn');
+            const formData = new FormData();
+            formData.append(ENTRY_STUDENT_NAME, studentName);
+            formData.append(ENTRY_ATTENDANCE, attendance);
 
-            btnAll.className = "chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-gray-100 text-gray-500 hover:bg-gray-200";
-            btnYes.className = "chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-gray-100 text-gray-500 hover:bg-gray-200";
-            btnNo.className = "chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-gray-100 text-gray-500 hover:bg-gray-200";
-
-            if (status === 'All') {
-                btnAll.className = "chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-chibi-accent text-white";
-            } else if (status === 'Tham gia') {
-                btnYes.className = "chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-emerald-500 text-white";
-            } else {
-                btnNo.className = "chibi-font px-4 py-1.5 rounded-full text-xs font-bold transition bg-rose-500 text-white";
-            }
-
-            renderTable();
-        }
-
-        async function handleDelete(id, name) {
-            if (confirm(`Bạn có chắc chắn muốn xóa phản hồi của Phụ huynh bé ${name}?`)) {
-                const ok = await window.deleteResponse(id);
-                if (ok) {
-                    showCustomModal("Đã Xóa ✨", `Đã dọn dẹp phản hồi của bé ${name} khỏi sổ quản lý.`, "fa-solid fa-trash-can text-amber-500 bg-amber-50");
-                }
-            }
-        }
-
-        function exportToGoogleDriveCSV() {
-            const list = window.getResponsesList();
-            if (list.length === 0) {
-                showCustomModal("Chưa có dữ liệu", "Không có phiếu phản hồi nào để xuất.", "fa-solid fa-triangle-exclamation text-amber-500 bg-amber-50");
-                return;
-            }
-
-            let csvContent = "\uFEFF"; // Thêm Byte Order Mark (BOM) để hỗ trợ tiếng Việt có dấu
-            csvContent += "Phụ huynh bé,Ý kiến họp phụ huynh,Thời gian đăng ký\r\n";
-
-            list.forEach(item => {
-                const student = `"Phụ huynh bé: ${item.studentName.replace(/"/g, '""')}"`;
-                const status = `"${item.attendance}"`;
-                const time = `"${new Date(item.timestamp).toLocaleString('vi-VN')}"`;
-                csvContent += `${student},${status},${time}\r\n`;
+            fetch(submitUrl, {
+                method: 'POST',
+                mode: 'no-cors',
+                body: formData
+            }).then(() => {
+                btn.className = "w-full bg-emerald-500 text-white font-bold py-3 px-4 rounded-2xl shadow-md transition";
+                btn.innerHTML = `<i class="fa-solid fa-circle-check"></i> Đã gửi thành công!`;
+                
+                alert(`Hệ thống đã ghi nhận phản hồi của Phụ huynh bé ${studentName}. Xin cảm ơn phụ huynh!`);
+                document.getElementById('google-feedback-form').reset();
+                selectOption(null);
+            }).catch(error => {
+                console.error('Lỗi:', error);
+                alert('Đã có lỗi xảy ra khi kết nối. Phụ huynh vui lòng gửi lại lần nữa.');
+                btn.disabled = false;
+                btn.innerHTML = `<i class="fa-solid fa-heart"></i> Gửi phản hồi cho Cô giáo`;
             });
-
-            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-            const url = URL.createObjectURL(blob);
-            const link = document.createElement("a");
-            link.setAttribute("href", url);
-            link.setAttribute("download", "Danh_Sach_Phan_Hoi_Lop_1_2.csv");
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-
-            document.getElementById('guide-drive-modal').classList.remove('hidden');
-            document.getElementById('guide-drive-modal').classList.add('flex');
-        }
-
-        function closeGuideModal() {
-            document.getElementById('guide-drive-modal').classList.remove('flex');
-            document.getElementById('guide-drive-modal').classList.add('hidden');
-        }
-
-        function showCustomModal(title, desc, iconClasses) {
-            document.getElementById('modal-title').innerText = title;
-            document.getElementById('modal-desc').innerText = desc;
-            
-            const iconSpan = document.getElementById('modal-icon');
-            iconSpan.className = `inline-flex items-center justify-center w-16 h-16 rounded-full mb-4 text-3xl ${iconClasses}`;
-            
-            if (iconClasses.includes('fa-circle-check')) {
-                iconSpan.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
-            } else if (iconClasses.includes('fa-triangle-exclamation')) {
-                iconSpan.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i>';
-            } else if (iconClasses.includes('fa-trash-can')) {
-                iconSpan.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
-            }
-
-            document.getElementById('custom-modal').classList.remove('hidden');
-            document.getElementById('custom-modal').classList.add('flex');
-        }
-
-        function closeModal() {
-            document.getElementById('custom-modal').classList.remove('flex');
-            document.getElementById('custom-modal').classList.add('hidden');
-        }
-
-        function escapeHtml(str) {
-            if (!str) return '';
-            return str
-                .replace(/&/g, "&amp;")
-                .replace(/</g, "&lt;")
-                .replace(/>/g, "&gt;")
-                .replace(/"/g, "&quot;")
-                .replace(/'/g, "&#039;");
-        }
+        });
     </script>
 </body>
 </html>
